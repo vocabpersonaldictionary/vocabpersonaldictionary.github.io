@@ -1,0 +1,36 @@
+{
+  "id": "./",
+  "name": "Vocab Personal Dictionary",
+  "short_name": "Vocab Personal Dictionary",
+  "description": "Vocab Personal Dictionary",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2a4368",
+  "theme_color": "#f4efe6",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icons/vocab-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/vnd.atesoz.vocab+json": [
+          ".vocab"
+        ]
+      }
+    }
+  ]
+}
