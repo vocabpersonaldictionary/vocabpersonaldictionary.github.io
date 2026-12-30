@@ -1,5 +1,5 @@
 'use strict';
-const VERSION="web-quiz-215";
+const VERSION="web-article-fields-223";
 const ROOT=new URL('./',self.location.href);
 const PREFIX='vocab-offline-'+ROOT.pathname.replace(/[^a-z0-9]/gi,'_')+'-';
 const CACHE=PREFIX+VERSION;
